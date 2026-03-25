@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+
+<html class="light scroll-smooth" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ambience | The Artisanal Cafe</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;0,900;1,400;1,700&amp;family=Manrope:wght@200;300;400;500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+tailwind.config = {
+  darkMode: "class",
+  theme: {
+    extend: {
+      colors: {
+        primary: "#361f1a",
+        "primary-container": "#4e342e",
+        secondary: "#934930",
+        "secondary-container": "#fd9e7e",
+        tertiary: "#222617",
+        "tertiary-container": "#373c2b",
+        background: "#fcf9f4",
+        surface: "#fcf9f4",
+        "surface-bright": "#fcf9f4",
+        "surface-dim": "#dcdad5",
+        "surface-container-lowest": "#ffffff",
+        "surface-container-low": "#f6f3ee",
+        "surface-container": "#f0ede8",
+        "surface-container-high": "#ebe8e3",
+        "surface-container-highest": "#e5e2dd",
+        "surface-variant": "#e5e2dd",
+        outline: "#827471",
+        "outline-variant": "#d4c3bf",
+        "on-primary": "#ffffff",
+        "on-primary-container": "#c19c94",
+        "on-secondary": "#ffffff",
+        "on-secondary-container": "#76331b",
+        "on-surface": "#1c1c19",
+        "on-surface-variant": "#504442",
+        "on-background": "#1c1c19",
+        "on-tertiary": "#ffffff",
+        "on-tertiary-container": "#a2a790",
+        "on-error": "#ffffff",
+        error: "#ba1a1a",
+        "error-container": "#ffdad6",
+      },
+      fontFamily: {
+        headline: ["Noto Serif", "serif"],
+        body: ["Manrope", "sans-serif"],
+        label: ["Manrope", "sans-serif"],
+        notoserif: ["Noto Serif", "serif"],
+        "noto-serif": ["Noto Serif", "serif"],
+        manrope: ["Manrope", "sans-serif"],
+        "plus-jakarta": ["Plus Jakarta Sans", "sans-serif"],
+        serif: ["Noto Serif", "serif"],
+        sans: ["Manrope", "sans-serif"],
+      },
+      boxShadow: {
+        soft: "0 20px 50px rgba(54,31,26,0.08)",
+      }
+    }
+  }
+}
+</script>
+<link href="assets/styles.css" rel="stylesheet"/>
+</head>
+<body class="page-shell has-announcement bg-background text-on-surface">
+
+<header class="site-header fixed top-0 left-0 right-0 z-50">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="nav-shell mt-3 border border-white/50 bg-[rgba(252,249,244,0.92)] shadow-soft backdrop-blur-xl">
+<div class="nav-row flex items-center justify-between gap-3 px-4 py-3 sm:px-6">
+<a class="brand font-headline text-xl sm:text-2xl italic font-bold text-primary" href="index.html">The Artisanal Cafe</a>
+<nav class="desktop-nav hidden xl:flex items-center justify-center gap-5 2xl:gap-7 text-[15px] text-on-surface-variant">
+<a class="text-on-surface-variant hover:text-primary" href="index.html">Home</a>
+<a class="text-on-surface-variant hover:text-primary" href="menu.html">Menu</a>
+<a class="text-on-surface-variant hover:text-primary" href="about.html">About</a>
+<a class="text-primary font-semibold" href="gallery.html">Gallery</a>
+<a class="text-on-surface-variant hover:text-primary" href="events.html">Events</a>
+<a class="text-on-surface-variant hover:text-primary" href="reservations.html">Reservations</a>
+<a class="text-on-surface-variant hover:text-primary" href="contact.html">Contact</a>
+</nav>
+<div class="desktop-actions hidden md:flex items-center gap-2 xl:gap-3">
+<a class="rounded-full border border-outline/25 px-4 py-2 text-sm font-semibold text-primary transition hover:bg-surface-container" href="reservations.html#online-order">Order Online</a>
+<a class="rounded-full bg-secondary px-4 py-2 text-sm font-semibold text-on-secondary transition hover:opacity-90" href="reservations.html">Reserve</a>
+</div>
+<button aria-expanded="false" aria-label="Toggle menu" class="xl:hidden inline-flex h-11 w-11 items-center justify-center rounded-full border border-outline/20 bg-white/80 text-primary" id="mobileMenuButton">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+<nav class="mobile-menu hidden border-t border-outline-variant/40 px-4 py-4 xl:hidden" id="mobileMenu">
+<div class="grid gap-2">
+<a class="rounded-xl px-4 py-3 text-sm text-on-surface-variant" href="index.html">Home</a>
+<a class="rounded-xl px-4 py-3 text-sm text-on-surface-variant" href="menu.html">Menu</a>
+<a class="rounded-xl px-4 py-3 text-sm text-on-surface-variant" href="about.html">About</a>
+<a class="rounded-xl px-4 py-3 text-sm bg-surface-container font-semibold text-primary" href="gallery.html">Gallery</a>
+<a class="rounded-xl px-4 py-3 text-sm text-on-surface-variant" href="events.html">Events</a>
+<a class="rounded-xl px-4 py-3 text-sm text-on-surface-variant" href="reservations.html">Reservations</a>
+<a class="rounded-xl px-4 py-3 text-sm text-on-surface-variant" href="contact.html">Contact</a>
+<a class="mt-2 rounded-xl border border-outline/20 px-4 py-3 text-sm font-semibold text-primary" href="reservations.html#online-order">Order Online</a>
+<a class="rounded-xl bg-secondary px-4 py-3 text-sm font-semibold text-on-secondary" href="reservations.html">Reserve a Table</a>
+</div>
+</nav>
+</div>
+</div>
+</header>
+<main class="site-content"><section class="relative h-[870px] flex items-center px-8 md:px-24 overflow-hidden mb-24">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover brightness-75 scale-105" data-alt="Cinematic wide shot of a premium cafe interior with dark wood textures, warm pendant lighting, and sunbeams filtering through large windows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBu10FPppoC50H7MYgS_uQhzuYl_d2cQoYF1FFuYz8QX_P2xV12VT0Kfk7Xv_OBevVW7MqBWenet2lO6G1GtF-JumT2PlYcH94fgfS1I1BlWFNqSWT_70zS7Niys9YmlQpy4EZag5Jl3RF9us8UATL7stO1-N_2s7fkdDKxtCbx9ZNXSVJRM_xxnvAin9sjEP8lD6djvqt0tw_dElbJnQ6JtvB73Cr2yKRRmdU5-cXS0BdsoZ3VYOdsRSHVomGvz734ObckkmCFw3k"/>
+<div class="absolute inset-0 bg-gradient-to-r from-primary/60 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-3xl text-white">
+<span class="font-noto-serif italic text-secondary-fixed-dim tracking-widest uppercase text-sm mb-4 block">The Experience</span>
+<h1 class="text-6xl md:text-8xl font-noto-serif font-bold leading-tight mb-8 tracking-tighter">
+                    Our <br/>Ambience
+                </h1>
+<p class="text-xl md:text-2xl font-light leading-relaxed max-w-xl text-surface-container-low">
+                    A sanctuary of roasted aromas and warm light. Step into a space designed for the slow pace of meaningful conversation and artisanal craft.
+                </p>
+</div>
+</section><section class="max-w-4xl mx-auto px-8 mb-32 text-center">
+<div class="inline-block w-12 h-[1px] bg-secondary mb-12"></div>
+<h2 class="text-4xl md:text-5xl font-noto-serif text-primary mb-8 leading-snug">The Heart of the Experience</h2>
+<p class="text-lg md:text-xl text-on-surface-variant font-light leading-loose italic">
+                "We believe a cafe is more than just a place to drink coffee. It's an alchemy of wood, light, and community. Every chair, every beam of light, and every steam of the milk is part of a larger story we invite you to inhabit."
+            </p>
+</section><section class="px-8 md:px-16 mb-40">
+
+<div class="flex flex-wrap justify-center gap-6 md:gap-12 mb-20 border-b border-outline-variant/20 pb-8">
+<button class="font-noto-serif text-secondary font-bold border-b-2 border-secondary pb-2 tracking-widest text-sm uppercase">All</button>
+<button class="font-noto-serif text-primary hover:text-secondary transition-colors pb-2 tracking-widest text-sm uppercase">Interior</button>
+<button class="font-noto-serif text-primary hover:text-secondary transition-colors pb-2 tracking-widest text-sm uppercase" data-link="product.html">Signature Drinks</button>
+<button class="font-noto-serif text-primary hover:text-secondary transition-colors pb-2 tracking-widest text-sm uppercase">Food</button>
+<button class="font-noto-serif text-primary hover:text-secondary transition-colors pb-2 tracking-widest text-sm uppercase">Outdoor Seating</button>
+<button class="font-noto-serif text-primary hover:text-secondary transition-colors pb-2 tracking-widest text-sm uppercase">Community Moments</button>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 auto-rows-[250px] md:auto-rows-[300px]">
+
+<div class="md:col-span-8 md:row-span-2 group relative overflow-hidden rounded-xl bg-surface-container-low p-2">
+<img class="w-full h-full object-cover rounded-lg group-hover:scale-105 transition-transform duration-700" data-alt="Interior view of cozy cafe nook with emerald green velvet chairs and a rustic wooden table under warm spotlighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAP1TCp11hmHkeOKTmTA48UN-ncT2grg6IolcPyUts2J5aymx4p1nqFEqc7VSkqG2TlqaAAaQWjZ7eQtFYXsG0J5fkCvMpm4n5LXmDcRHBq-ftrLpiIkdmmN98AZnC_yWo-WiyhrP5vyOVNei-rLKkLZDd5AVwY7aBMHafvxJOCTABbG3g1piWpTcHvpr-cz8gmCasMWGivepr8KnCn3SiPAdC2OOiyH2hMH2XJjPtCsuTRJxW78oo6gUKW13WTDW8E_lM_IVHA0A"/>
+<div class="absolute bottom-6 left-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-surface/90 backdrop-blur-md px-4 py-2 rounded-full">
+<span class="text-xs font-bold tracking-widest uppercase text-primary">The Corner Nook</span>
+</div>
+</div>
+
+<div class="md:col-span-4 md:row-span-3 group relative overflow-hidden rounded-xl bg-surface-container-low p-2">
+<img class="w-full h-full object-cover rounded-lg group-hover:scale-105 transition-transform duration-700" data-alt="Close-up of a perfectly poured latte with intricate heart-shaped latte art in a ceramic artisanal cup" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjoVHlHPZkS_wWEsLnSsd8G7GV8Kjmqd_VNpboQCGRy5truKlLUgiPNaPHO6i71QTOhkZ8PlkghsIMXWvnpmcXSTTvSDhY5HUkcdxvqHuyQQ3gWkH42Ibda52fwfiP_m9y5_fWcBQAV-AVpS9LMoZWi4o9QfusNI90dXlF522tN2-Cmf1gPj7SBfXDZnstJoV7N6SGgNT4QiJrwdzxGkH0JFwXBrsl3wWT0pw5v7E_TpO5aRUqGLgMrtOkksKApb9B-LPl9Pfj0zQ"/>
+</div>
+
+<div class="md:col-span-4 md:row-span-1 group relative overflow-hidden rounded-xl bg-surface-container-low p-2">
+<img class="w-full h-full object-cover rounded-lg group-hover:scale-105 transition-transform duration-700" data-alt="Freshly baked artisan pastries on a cooling rack with a dusting of powdered sugar in a bright morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDeDU7doi7mENQllufKLQQtwRLSbmph4-BTOtDtKxQAozjLh3t8VuoWY3HPN3rsLhvyBu2hgwWIfNVT50U5B46koouuMylcQsj_Qp3UIGE5b2bq9NPZ2puDAqZSTdNfO76zyVuTMT-S0X5ulSNbNPXIuzMl0nhaFQB3AUCx6t1NOd9Eu1iOhUrAYNbjbrzRJRgNOOGRstCJimBIZ5Q5dZTxkYACYq1R4IL9UMzmnyo5CGpUlfWW4AxMSRrMb1SsWGWniv3MLjydwjc"/>
+</div>
+
+<div class="md:col-span-4 md:row-span-2 group relative overflow-hidden rounded-xl bg-surface-container-low p-2">
+<img class="w-full h-full object-cover rounded-lg group-hover:scale-105 transition-transform duration-700" data-alt="Candid shot of two people laughing and sharing coffee over an open laptop in a sun-drenched cafe seating area" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFwcvnvoAsMU5cn8v5xgaCG1nZwpQaXQJBoxjBYjG2W6SjrnSQ9y8M7x1EdNZuI7X5ZEoOCdONbtaOtWLXg2nhWSLLPwXB8q9au8qfrtMUUabVsrtnj2aC39r5oy3J1qD5HY6DTp2egykWaooQHrAgK4gXLeyqjmQOdrbEgRNObZz5grmsiSjpClklLMxyeL1PO43xVAZOOOkeHivMu3WkWWRHczhreL-b5SJ-nFC5pfWvUNoC_psX02p6c8-uu8N8j87jKsBn8Yg"/>
+</div>
+
+<div class="md:col-span-4 md:row-span-2 group relative overflow-hidden rounded-xl bg-surface-container-low p-2">
+<img class="w-full h-full object-cover rounded-lg group-hover:scale-105 transition-transform duration-700" data-alt="Outdoor Parisian style cafe seating with wrought iron tables on a cobblestone sidewalk surrounded by potted flowers" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuTzG9g-HAV6MzVu1ehzIyZm7egz_gfeMRcueEpJHtge2nVVTtcceTUIZ_upuo_3VoqbzH_02F_cHNpF4DKWAOvVzRYfs7bh_gNnaEevzRJMaYkC4YYDG9Jqkb5p7kTpkDbQ5HqtqJaXv6cJJ66plVAPCVxLv_9WU-1ZATbFyyPORe9WCa2PoXXcjGs7zwMiDOFB4-TNK5IU62thw5XWDhNtdk2KsbYAWSF-R0c0IkTFvH2sWjH6Uc42c7bImwiyAbu-PdbyCXQ3s"/>
+</div>
+
+<div class="md:col-span-8 md:row-span-1 group relative overflow-hidden rounded-xl bg-surface-container-low p-2">
+<img class="w-full h-full object-cover rounded-lg group-hover:scale-105 transition-transform duration-700" data-alt="Detailed close-up of a decadent chocolate molten cake with a gold leaf garnish on a matte black designer plate" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCd0s5MDjz2JsTcsLSDrM3rJNCjgtX03fhw4M2V-UqdzZW7WYwu3artUO99Lz-muA1dIyBMLYgd67SqRDXoq-nEa1DfEq00dO3N40e_cl-x-uid_HLbeJ9X9aFLEJlrmDGbMnTGo00Oz70h7ii9zMkSv_vq51j7uy3P71AUx2ocXgWKKZ0vGlzBectdwA8Aef6kbB_8Mqmnk3qrSl0rux2xbQObGzNiVdkvNMiciYOcbcyNywfNAL-a3gzsqP9MLuFaE3um1itpT8M"/>
+</div>
+</div>
+</section><section class="mb-40 px-8">
+<div class="max-w-6xl mx-auto relative rounded-3xl overflow-hidden aspect-[16/9] group cursor-pointer shadow-2xl shadow-primary/10">
+<img class="w-full h-full object-cover brightness-50 group-hover:scale-105 transition-transform duration-[2000ms]" data-alt="A moody, high-shutter speed shot of espresso being pulled from a vintage lever machine with rich golden crema" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8Yk9QUCR0ROZ02ChHSP_4Q1sxOggeK1he3Wlfll_LawjPuu9LXGVnCA5JG9zyWHVVpZyYNS2SIxU42FQfJEwiPW6iQ141a_-mCqrhxHohW0D3WyIy6vL-fNgg7KiqEq0jNpRfwTbJkXkmSaQ7cMmk6Olf-wXRhAjT6UHAmgnaXWblE-y0QJyW2pKipL5hAtjY-ed_eDBM5np3zkR3tx_VC0NHqYnLP_coZH9FEUrlJQjMU7_UZXCT5mNJwY0naiwRJOjGeVI-xcU"/>
+<div class="absolute inset-0 flex flex-col items-center justify-center text-white">
+<div class="w-24 h-24 rounded-full border border-white/30 flex items-center justify-center bg-white/10 backdrop-blur-md mb-8 group-hover:scale-110 transition-transform custom-steam-ease">
+<span class="material-symbols-outlined text-5xl" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+<span class="font-noto-serif italic text-2xl tracking-wide">The Daily Alchemy</span>
+<p class="mt-4 text-surface-variant font-light tracking-[0.2em] uppercase text-xs">A film by The Artisanal Cafe</p>
+</div>
+</div>
+</section><section class="bg-surface-container-low py-32 px-8">
+<div class="max-w-4xl mx-auto text-center">
+<h3 class="text-4xl md:text-6xl font-noto-serif text-primary mb-12">Find Your Corner</h3>
+<p class="text-on-surface-variant text-lg mb-16 leading-relaxed max-w-2xl mx-auto">
+                    Whether you're seeking a focused morning or a leisurely afternoon, our doors are open. Experience the modern alchemy for yourself.
+                </p>
+<div class="flex flex-col md:flex-row items-center justify-center gap-8">
+<button class="bg-secondary text-on-primary px-12 py-5 rounded-lg text-lg font-semibold hover:bg-secondary-container hover:text-on-secondary-container transition-all custom-steam-ease shadow-lg shadow-secondary/20" data-link="reservations.html">
+                        Reserve Your Table
+                    </button>
+<button class="group flex items-center gap-3 text-primary font-bold text-lg" data-link="contact.html">
+                        View Location 
+                        <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</button>
+</div>
+</div>
+</section>
+</main>
+<footer class="mt-20 border-t border-outline-variant/30 bg-primary text-white">
+<div class="mx-auto grid max-w-7xl gap-12 px-4 py-14 sm:px-6 lg:grid-cols-4 lg:px-8">
+<div>
+<div class="font-headline text-2xl italic">The Artisanal Cafe</div>
+<p class="mt-4 max-w-sm text-sm leading-7 text-white/75">
+        A warm, editorial-inspired café experience built around slow mornings, thoughtful meals, and memorable gatherings.
+      </p>
+<div class="mt-6 flex items-center gap-3 text-white/70">
+<span class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/15">ig</span>
+<span class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/15">fb</span>
+<span class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/15">x</span>
+</div>
+</div>
+<div>
+<h3 class="font-semibold uppercase tracking-[0.18em] text-xs text-white/70">Explore</h3>
+<ul class="mt-5 space-y-3 text-sm text-white/80">
+<li><a class="hover:text-white" href="index.html">Home</a></li>
+<li><a class="hover:text-white" href="menu.html">Menu</a></li>
+<li><a class="hover:text-white" href="about.html">About Us</a></li>
+<li><a class="hover:text-white" href="gallery.html">Gallery</a></li>
+</ul>
+</div>
+<div>
+<h3 class="font-semibold uppercase tracking-[0.18em] text-xs text-white/70">Visit</h3>
+<ul class="mt-5 space-y-3 text-sm text-white/80">
+<li><a class="hover:text-white" href="reservations.html">Reservations</a></li>
+<li><a class="hover:text-white" href="events.html">Events &amp; Offers</a></li>
+<li><a class="hover:text-white" href="contact.html">Hours &amp; Location</a></li>
+<li><a class="hover:text-white" href="product.html">Featured Drink</a></li>
+</ul>
+</div>
+<div>
+<h3 class="font-semibold uppercase tracking-[0.18em] text-xs text-white/70">Contact</h3>
+<div class="mt-5 space-y-3 text-sm text-white/80">
+<p>245 Market Lane, Arts District</p>
+<p>(555) 014-CAFE</p>
+<p>hello@artisanalcafe.demo</p>
+<p>Mon–Sun: 7:00 AM – 9:00 PM</p>
+</div>
+</div>
+</div>
+<div class="border-t border-white/10">
+<div class="mx-auto flex max-w-7xl flex-col gap-3 px-4 py-5 text-xs uppercase tracking-[0.18em] text-white/55 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
+<p>© 2026 The Artisanal Cafe Demo Project</p>
+<p>Unified responsive front-end build</p>
+</div>
+</div>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

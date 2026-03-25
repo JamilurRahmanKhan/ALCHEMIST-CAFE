@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+
+<html class="light scroll-smooth" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Events &amp; Special Offers | Artisan Roast &amp; Hearth</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;0,900;1,400;1,700&amp;family=Manrope:wght@200;300;400;500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+tailwind.config = {
+  darkMode: "class",
+  theme: {
+    extend: {
+      colors: {
+        primary: "#361f1a",
+        "primary-container": "#4e342e",
+        secondary: "#934930",
+        "secondary-container": "#fd9e7e",
+        tertiary: "#222617",
+        "tertiary-container": "#373c2b",
+        background: "#fcf9f4",
+        surface: "#fcf9f4",
+        "surface-bright": "#fcf9f4",
+        "surface-dim": "#dcdad5",
+        "surface-container-lowest": "#ffffff",
+        "surface-container-low": "#f6f3ee",
+        "surface-container": "#f0ede8",
+        "surface-container-high": "#ebe8e3",
+        "surface-container-highest": "#e5e2dd",
+        "surface-variant": "#e5e2dd",
+        outline: "#827471",
+        "outline-variant": "#d4c3bf",
+        "on-primary": "#ffffff",
+        "on-primary-container": "#c19c94",
+        "on-secondary": "#ffffff",
+        "on-secondary-container": "#76331b",
+        "on-surface": "#1c1c19",
+        "on-surface-variant": "#504442",
+        "on-background": "#1c1c19",
+        "on-tertiary": "#ffffff",
+        "on-tertiary-container": "#a2a790",
+        "on-error": "#ffffff",
+        error: "#ba1a1a",
+        "error-container": "#ffdad6",
+      },
+      fontFamily: {
+        headline: ["Noto Serif", "serif"],
+        body: ["Manrope", "sans-serif"],
+        label: ["Manrope", "sans-serif"],
+        notoserif: ["Noto Serif", "serif"],
+        "noto-serif": ["Noto Serif", "serif"],
+        manrope: ["Manrope", "sans-serif"],
+        "plus-jakarta": ["Plus Jakarta Sans", "sans-serif"],
+        serif: ["Noto Serif", "serif"],
+        sans: ["Manrope", "sans-serif"],
+      },
+      boxShadow: {
+        soft: "0 20px 50px rgba(54,31,26,0.08)",
+      }
+    }
+  }
+}
+</script>
+<link href="assets/styles.css" rel="stylesheet"/>
+</head>
+<body class="page-shell has-announcement bg-background text-on-surface">
+
+<header class="site-header fixed top-0 left-0 right-0 z-50">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="nav-shell mt-3 border border-white/50 bg-[rgba(252,249,244,0.92)] shadow-soft backdrop-blur-xl">
+<div class="nav-row flex items-center justify-between gap-3 px-4 py-3 sm:px-6">
+<a class="brand font-headline text-xl sm:text-2xl italic font-bold text-primary" href="index.html">The Artisanal Cafe</a>
+<nav class="desktop-nav hidden xl:flex items-center justify-center gap-5 2xl:gap-7 text-[15px] text-on-surface-variant">
+<a class="text-on-surface-variant hover:text-primary" href="index.html">Home</a>
+<a class="text-on-surface-variant hover:text-primary" href="menu.html">Menu</a>
+<a class="text-on-surface-variant hover:text-primary" href="about.html">About</a>
+<a class="text-on-surface-variant hover:text-primary" href="gallery.html">Gallery</a>
+<a class="text-primary font-semibold" href="events.html">Events</a>
+<a class="text-on-surface-variant hover:text-primary" href="reservations.html">Reservations</a>
+<a class="text-on-surface-variant hover:text-primary" href="contact.html">Contact</a>
+</nav>
+<div class="desktop-actions hidden md:flex items-center gap-2 xl:gap-3">
+<a class="rounded-full border border-outline/25 px-4 py-2 text-sm font-semibold text-primary transition hover:bg-surface-container" href="reservations.html#online-order">Order Online</a>
+<a class="rounded-full bg-secondary px-4 py-2 text-sm font-semibold text-on-secondary transition hover:opacity-90" href="reservations.html">Reserve</a>
+</div>
+<button aria-expanded="false" aria-label="Toggle menu" class="xl:hidden inline-flex h-11 w-11 items-center justify-center rounded-full border border-outline/20 bg-white/80 text-primary" id="mobileMenuButton">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+<nav class="mobile-menu hidden border-t border-outline-variant/40 px-4 py-4 xl:hidden" id="mobileMenu">
+<div class="grid gap-2">
+<a class="rounded-xl px-4 py-3 text-sm text-on-surface-variant" href="index.html">Home</a>
+<a class="rounded-xl px-4 py-3 text-sm text-on-surface-variant" href="menu.html">Menu</a>
+<a class="rounded-xl px-4 py-3 text-sm text-on-surface-variant" href="about.html">About</a>
+<a class="rounded-xl px-4 py-3 text-sm text-on-surface-variant" href="gallery.html">Gallery</a>
+<a class="rounded-xl px-4 py-3 text-sm bg-surface-container font-semibold text-primary" href="events.html">Events</a>
+<a class="rounded-xl px-4 py-3 text-sm text-on-surface-variant" href="reservations.html">Reservations</a>
+<a class="rounded-xl px-4 py-3 text-sm text-on-surface-variant" href="contact.html">Contact</a>
+<a class="mt-2 rounded-xl border border-outline/20 px-4 py-3 text-sm font-semibold text-primary" href="reservations.html#online-order">Order Online</a>
+<a class="rounded-xl bg-secondary px-4 py-3 text-sm font-semibold text-on-secondary" href="reservations.html">Reserve a Table</a>
+</div>
+</nav>
+</div>
+</div>
+</header>
+<main class="site-content"><section class="px-8 max-w-screen-2xl mx-auto mt-16 mb-24">
+<nav class="flex items-center gap-2 text-sm text-on-surface-variant mb-6 uppercase tracking-widest font-semibold">
+<a class="hover:text-secondary transition-colors" href="index.html">Home</a>
+<span class="material-symbols-outlined text-xs" data-icon="chevron_right">chevron_right</span>
+<span class="text-primary">Events</span>
+</nav>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-end">
+<div>
+<h1 class="font-notoSerif text-6xl md:text-8xl text-primary leading-[1.1] tracking-tighter mb-8">
+                        Events &amp; <br/> Special <span class="italic text-secondary">Offers</span>
+</h1>
+<p class="text-xl text-on-surface-variant max-w-xl leading-relaxed">
+                        At Artisan Roast &amp; Hearth, we believe the best coffee is shared. From evening jazz to experimental cuppings, discover the pulse of our local community.
+                    </p>
+</div>
+<div class="hidden lg:block pb-4 border-b border-outline-variant/30 text-right">
+<p class="text-secondary font-notoSerif italic text-2xl">Crafted for the Modern Alchemist.</p>
+</div>
+</div>
+</section><section class="px-8 max-w-screen-2xl mx-auto mb-32">
+<div class="relative min-h-[600px] flex items-center rounded-xl overflow-hidden group">
+<div class="absolute inset-0 bg-primary/40 z-10"></div>
+<img class="absolute inset-0 w-full h-full object-cover steam-transition group-hover:scale-105" data-alt="atmospheric indoor cafe at night with warm candle lighting, a jazz trio playing in the corner, and people enjoying coffee and wine" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7FvpE90fUjO8710q1iH6VHyMjYukk8hDKyfyAi32ZCW8DTywvjvqEssUfRWenXWxLn-8GldGsFIDdsGAC-bGBmMAqT7S90WXHR3QJQBVk-qP9bc5yskI8WKibfBzgmBf7pJI002pVqLpAvZ3R6-8LacuMjmwPD4FpPKvJQHcy24AkD2IkOz73V4EAaphuhuWI-ZQWLbJK9J4AdGqxgOJVTjHu6-Ks02L-gj3N3EoB_7_uGC1NGxOrk509Mx2rN5AHnb7HBu7_jUg"/>
+<div class="relative z-20 p-12 lg:p-24 max-w-3xl">
+<div class="inline-flex items-center gap-2 bg-secondary text-on-secondary px-4 py-1 rounded-full text-sm font-bold tracking-widest uppercase mb-6">
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+                        Featured Highlight
+                    </div>
+<h2 class="font-notoSerif text-5xl md:text-7xl text-white mb-6">Candlelit Jazz Evening</h2>
+<p class="text-white/90 text-xl mb-10 leading-relaxed max-w-xl">
+                        Join us every Friday night for an intimate musical journey. Local maestros perform soul-soothing jazz while you enjoy our signature nocturnal brews and artisanal boards.
+                    </p>
+<div class="flex flex-wrap gap-8 items-center mb-12 text-white/80">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined" data-icon="calendar_today">calendar_today</span>
+<span>Every Friday, 8:00 PM</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined" data-icon="confirmation_number">confirmation_number</span>
+<span>Limited Tables Available</span>
+</div>
+</div>
+<button class="bg-surface text-primary px-10 py-4 rounded-lg font-bold text-lg steam-transition hover:bg-secondary hover:text-white shadow-xl" data-link="reservations.html">
+                        Reserve a Table
+                    </button>
+</div>
+</div>
+</section><section class="px-8 max-w-screen-2xl mx-auto mb-32">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-16">
+<div>
+<h3 class="font-notoSerif text-4xl text-primary mb-4">Upcoming Gatherings</h3>
+<div class="h-1 w-24 bg-secondary"></div>
+</div>
+<p class="text-on-surface-variant max-w-md font-medium">Small-batch experiences for coffee enthusiasts and community creators.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+
+<div class="group flex flex-col h-full bg-surface-container-low rounded-xl overflow-hidden steam-transition hover:-translate-y-2">
+<div class="relative aspect-[4/3] overflow-hidden">
+<img class="w-full h-full object-cover steam-transition group-hover:scale-110" data-alt="close-up of hands pouring water into a pour-over coffee dripper during a professional workshop session" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdjCeX0RUC7Olu5tXdbwst_uwbbBBWXIERA754Lr0zxGbPX1ywPT_CI4rUwdkVkIVpi9ndA2wVvCJV0q2ivoTNXnAYm0MOPeWPxeBPpVMf6NJHIwIJp3xrAOfbK09FcUt9ViDpa7khYGs9RX2r2WYDEdnWfUTO9qsU-E9tA9dSTtZXSawI6GXqT4bX2RF4qDjzceTuUDHpLxt_ceJfJ7Adp0BMq1M_NrFILuJT5NmptCMWLSsKYzAw-0lJgm6IckGOR3kO6LZnt3Q"/>
+<div class="absolute top-4 right-4 bg-white px-4 py-2 rounded-lg shadow-lg text-center leading-none">
+<span class="block text-2xl font-bold text-primary">12</span>
+<span class="text-xs uppercase font-bold text-secondary">Oct</span>
+</div>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<h4 class="font-notoSerif text-2xl text-primary mb-4">Coffee Tasting Workshop</h4>
+<p class="text-on-surface-variant mb-8 flex-grow">Learn the delicate art of cupping with our head roaster. Explore origins, processing methods, and sensory notes.</p>
+<button class="w-full border-2 border-primary text-primary py-3 rounded-lg font-bold steam-transition hover:bg-primary hover:text-on-primary">
+                            Register Now
+                        </button>
+</div>
+</div>
+
+<div class="group flex flex-col h-full bg-surface-container-low rounded-xl overflow-hidden steam-transition hover:-translate-y-2">
+<div class="relative aspect-[4/3] overflow-hidden">
+<img class="w-full h-full object-cover steam-transition group-hover:scale-110" data-alt="top-down view of a colorful brunch table with eggs, avocados, fresh coffee, and croissants in a sunlit cafe" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAn5Q3tV-6-_sSF23k0VOlpV8MaVwM7lAOkDm828xYwcNU0H5-EnIVmxpvmhjelzjQ5f4nOr4nGa0khqKDV4y4lHjWdLgXoqQ1Xijv5EbdYjfVAcbkg4rMCAoL9BVhSyi9L0hd2SBQiMX7tLR7gAtTtyw2ZfqnM6VbkFz7-di7Y4cW6cocpewhO4j8sdgpozn6OfKAEV8WC1AnnTDRFJGtWcTdCT4w1kByRgsEmTwvkiUaJkIicsqVE2qFBj9l48QqxM_PRUuwGzFM"/>
+<div class="absolute top-4 right-4 bg-white px-4 py-2 rounded-lg shadow-lg text-center leading-none">
+<span class="block text-2xl font-bold text-primary">15</span>
+<span class="text-xs uppercase font-bold text-secondary">Oct</span>
+</div>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<h4 class="font-notoSerif text-2xl text-primary mb-4">Weekend Brunch Club</h4>
+<p class="text-on-surface-variant mb-8 flex-grow">A curated four-course brunch experience featuring seasonal produce and experimental morning cocktails.</p>
+<button class="w-full border-2 border-primary text-primary py-3 rounded-lg font-bold steam-transition hover:bg-primary hover:text-on-primary">
+                            Book Table
+                        </button>
+</div>
+</div>
+
+<div class="group flex flex-col h-full bg-surface-container-low rounded-xl overflow-hidden steam-transition hover:-translate-y-2">
+<div class="relative aspect-[4/3] overflow-hidden">
+<img class="w-full h-full object-cover steam-transition group-hover:scale-110" data-alt="vintage typewriter and a cup of coffee on a dark wooden table in a moody, literary cafe setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDAKcySH-N1qOTOGKH6O0OF7UpmsEk8FWAQN58IwdStrE3nQkN70I8xV5FYJU6ta90QEJPWXY4tTQnrsvfrDP6Qoh6Rldh3h80AcRt1uBc9f_N1qnUg6wZl-P-QkXXjmoaMwvG3eZ-ho_dLLPiqkvOVdqS01rHJYPJLhbFucqF52bO4dRK0wscnjpRolO80rdvo5GfLigmhe93rQIO0JVYjr_zWJpp6_K49u9rnDiX7BN72UeIESlGmyLIMCBW50uaSE-c4oOqiyE"/>
+<div class="absolute top-4 right-4 bg-white px-4 py-2 rounded-lg shadow-lg text-center leading-none">
+<span class="block text-2xl font-bold text-primary">21</span>
+<span class="text-xs uppercase font-bold text-secondary">Oct</span>
+</div>
+</div>
+<div class="p-8 flex flex-col flex-grow">
+<h4 class="font-notoSerif text-2xl text-primary mb-4">Poetry Open Mic Night</h4>
+<p class="text-on-surface-variant mb-8 flex-grow">An open floor for wordsmiths. Share your verses or simply soak in the atmosphere of spoken word art.</p>
+<button class="w-full border-2 border-primary text-primary py-3 rounded-lg font-bold steam-transition hover:bg-primary hover:text-on-primary">
+                            Save a Seat
+                        </button>
+</div>
+</div>
+</div>
+</section><section class="bg-surface-container py-32 mb-32">
+<div class="px-8 max-w-screen-2xl mx-auto">
+<div class="text-center mb-20">
+<h3 class="font-notoSerif text-5xl text-primary mb-4">Exclusive Member Perks</h3>
+<p class="text-on-surface-variant italic">Refining the art of the daily ritual.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+<div class="bg-surface p-12 rounded-xl text-center border border-outline-variant/10 steam-transition hover:shadow-2xl">
+<div class="w-16 h-16 bg-secondary-container/20 rounded-full flex items-center justify-center mx-auto mb-8">
+<span class="material-symbols-outlined text-secondary text-3xl" data-icon="coffee">coffee</span>
+</div>
+<h5 class="font-notoSerif text-2xl text-primary mb-2">Happy Hour</h5>
+<p class="text-on-surface-variant mb-6 uppercase text-sm font-bold tracking-widest">2-for-1 Signature Lattes</p>
+<p class="text-on-surface-variant mb-8 text-sm">Valid Monday - Thursday from 2:00 PM to 4:00 PM. Perfect for afternoon meetings.</p>
+<span class="text-secondary font-bold text-xs bg-secondary/10 px-4 py-2 rounded-full">ACTIVE OFFER</span>
+</div>
+
+<div class="bg-surface p-12 rounded-xl text-center border border-outline-variant/10 steam-transition hover:shadow-2xl">
+<div class="w-16 h-16 bg-tertiary-container/10 rounded-full flex items-center justify-center mx-auto mb-8">
+<span class="material-symbols-outlined text-tertiary text-3xl" data-icon="bakery_dining">bakery_dining</span>
+</div>
+<h5 class="font-notoSerif text-2xl text-primary mb-2">Pastry &amp; Brew Combo</h5>
+<p class="text-on-surface-variant mb-6 uppercase text-sm font-bold tracking-widest">The Hearth's Morning Pair</p>
+<p class="text-on-surface-variant mb-8 text-sm">Any house roast coffee + one fresh pastry for just $9. Available until noon daily.</p>
+<span class="text-tertiary font-bold text-xs bg-tertiary/10 px-4 py-2 rounded-full">DAILY SPECIAL</span>
+</div>
+
+<div class="bg-surface p-12 rounded-xl text-center border border-outline-variant/10 steam-transition hover:shadow-2xl">
+<div class="w-16 h-16 bg-primary-container/10 rounded-full flex items-center justify-center mx-auto mb-8">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="loyalty">loyalty</span>
+</div>
+<h5 class="font-notoSerif text-2xl text-primary mb-2">First Visit Welcome</h5>
+<p class="text-on-surface-variant mb-6 uppercase text-sm font-bold tracking-widest">15% Off Your First Order</p>
+<p class="text-on-surface-variant mb-8 text-sm">Join our Hearth Circle mailing list and receive a unique welcome code instantly.</p>
+<span class="text-primary font-bold text-xs bg-primary/10 px-4 py-2 rounded-full">NEW ALCHEMISTS</span>
+</div>
+</div>
+</div>
+</section><section class="px-8 max-w-screen-2xl mx-auto mb-32">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-5 order-2 lg:order-1">
+<span class="text-secondary font-bold tracking-widest uppercase text-sm mb-4 block">Seasonal Alchemy</span>
+<h3 class="font-notoSerif text-5xl text-primary mb-8">The Harvest Menu</h3>
+<div class="space-y-12">
+<div class="flex gap-6 items-start group">
+<div class="w-20 h-20 shrink-0 rounded-lg overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="latte art on a spiced coffee drink with a cinnamon stick and autumn spices scattered on a wooden table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB075eoDexZJCkO2gHydP8UO68IoSV_-4YxO5njX_r5rPraVR5Ns1aQRzS06TF9mGFfz0GlAGIq8DRPdT9CCi--SGNgkenBYNoWlvUpnQAn7iyhEf0w5JgLQYOl9OS9rXhaqGT-NtRbVaEJHZQKipC4uGi-V4AxdkGA4g-Kzz1de5684qRiu4sBKchM5HlskT4DNVMt_l8NsX916JdkYEq_4FTbFxY0YzOQJjpKBI70wTlO_DDYRHCJgCQVLPeXY4tXzJEqwcYb8cQ"/>
+</div>
+<div>
+<h6 class="font-bold text-lg text-primary mb-1 group-hover:text-secondary steam-transition">Maple Pecan Latte</h6>
+<p class="text-on-surface-variant">House-made Vermont maple syrup, toasted pecan reduction, and smooth espresso.</p>
+</div>
+</div>
+<div class="flex gap-6 items-start group">
+<div class="w-20 h-20 shrink-0 rounded-lg overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="glistening spiced apple tart with flaky crust and golden caramel glaze on a ceramic plate" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDO_QmD66h1KFTmb06Dl7iwmEUSo3d7mZVecTSrZnQbljbgcKMSfX6iJIrJ980tMw5Rbdnq2hp1qYlVhjCAHCQo2z7r8yKuq_gqq2SN6628MQiDPtXn_V4Ifzbe7Pb1CosE8x2CpdncifFhHvwt9cdyz4qx6AsEm0Lzfp-TyOiASv82e5AvHU9cJCQXFmVo2n3J2Mqp_SmdpagZXZnZi2klygF0-Is7CTs_tqayEymINK9Cj_ZvHTF7H98yDweT6nHZ_v3Mh914FdE"/>
+</div>
+<div>
+<h6 class="font-bold text-lg text-primary mb-1 group-hover:text-secondary steam-transition">Spiced Apple Tart</h6>
+<p class="text-on-surface-variant">Flaky butter pastry filled with caramelized orchard apples and cinnamon-nutmeg crumble.</p>
+</div>
+</div>
+<div class="flex gap-6 items-start group">
+<div class="w-20 h-20 shrink-0 rounded-lg overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="frothy pumpkin spiced latte in a tall glass mug with a dusting of nutmeg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDh95MI3-0tuDrBNJehUhO6f7aA2dZhlFipqDqtEtFU1vBZ5CHQcKCoRKAxpIZ7u2vuB-MH20vZJTpFuu20dZcv9AG8ZJgxG5pQUM_WJYx6k1SPFiNYURKKZnweB0p4ouqrPz_w5m-o65-Dh6Q-08_WOMIYtFkhiVGZHVMR5cfntElOyxyD_nsooFgReJqYZtwn_dS94-RgnPX-dOq7ZnCQTrOR4oyAQhb0ndW1fYqinXAMoAEgCLL-WhybgMEsEaksHyGoCWv27Eo"/>
+</div>
+<div>
+<h6 class="font-bold text-lg text-primary mb-1 group-hover:text-secondary steam-transition">Pumpkin Oat Cold Brew</h6>
+<p class="text-on-surface-variant">24-hour steeped cold brew topped with creamy pumpkin-infused oat foam.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-7 order-1 lg:order-2">
+<div class="relative rounded-2xl overflow-hidden aspect-square lg:aspect-video">
+<img class="w-full h-full object-cover" data-alt="close-up artistic shot of coffee beans and seasonal spices being ground together" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuqSga_e8J0m1BNW1pFlYZK4EiQk8BwOyXmJZ9gtr0djBspk21qTajkbpgSPbdaqJrr9l4PHeVpBi2ymbPXdVZ78fv8JbOFgJrs188vWbj43G3PXx7nJl_IhzUhmBJGd7WR5O3XhY3EcckyhDig-sDNruqmsjybseotNpgNfs8nXp0B4mz7QlqwcKFrj0KTe4UhOWANiBeYRiQN3gm4CBA0T6Om-BJpaiHJOay5QoLqmGXmUUpd_MuDSzcLEm5eXpMUc-nr6oSrBY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent"></div>
+<div class="absolute bottom-12 left-12 text-white">
+<p class="font-notoSerif italic text-3xl mb-2">Available for a limited time</p>
+<p class="uppercase tracking-[0.2em] text-sm opacity-80">October – November only</p>
+</div>
+</div>
+</div>
+</div>
+</section><section class="px-8 max-w-screen-2xl mx-auto mb-32">
+<div class="bg-primary text-on-primary rounded-2xl overflow-hidden flex flex-col lg:flex-row">
+<div class="p-12 lg:p-24 lg:w-1/2 flex flex-col justify-center">
+<h3 class="font-notoSerif text-4xl md:text-5xl mb-8 leading-tight">Your Moments, <br/><span class="italic text-primary-fixed">Our Sanctuary.</span></h3>
+<p class="text-primary-fixed/80 text-lg mb-12 leading-relaxed">
+                        Looking for a cozy corner for your book club, a quiet space for a strategy meeting, or a warm setting for a private celebration? Our "Hearth Corner" is available for intimate private bookings.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-6">
+<button class="bg-secondary text-on-secondary px-8 py-4 rounded-lg font-bold steam-transition hover:opacity-90">
+                            Book Your Event
+                        </button>
+<button class="border border-on-primary/30 text-on-primary px-8 py-4 rounded-lg font-bold steam-transition hover:bg-on-primary/10">
+                            Download Brochure
+                        </button>
+</div>
+</div>
+<div class="lg:w-1/2 min-h-[400px]">
+<img class="w-full h-full object-cover" data-alt="a cozy, modern private meeting room in a cafe with warm wood textures and a large communal table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuChY7DTUNaRjrQKJBJDivJiW_FPcn2G2ZydyljtcXsdWju-wRVUSH-lJNYT0Cl_lsB3YfjQBDDyfg_SoUG5XAuGdtKHx9rPlZKioCFa6ZMNXAIGEP-ML-5JMUQJKRHUDbeQWe4jg0dprBNs0FCnSvTNqRhq3hUPxNsqQzWgyeANifdgFUnf-tOC3LVZqAA9OLpdxsrM2N6Akb3OmguFJ_wa-AEBqxf4kfiIq2IjsulRQ88Ksd6GIcP_5hhDvSkCtTxhjyfRi-2gbxU"/>
+</div>
+</div>
+</section><section class="mb-32 relative overflow-hidden">
+<div class="bg-secondary/10 py-32 px-8 text-center rounded-3xl max-w-7xl mx-auto">
+<span class="material-symbols-outlined text-secondary text-5xl mb-8" data-icon="auto_awesome">auto_awesome</span>
+<h2 class="font-notoSerif text-4xl md:text-5xl text-primary mb-6">Don't Miss a Single Pour</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto mb-12 text-lg">
+                    Join the Artisan Roast &amp; Hearth newsletter to receive weekly event updates, early access to workshop bookings, and exclusive seasonal secret menu items.
+                </p>
+<form class="max-w-md mx-auto flex flex-col sm:flex-row gap-4">
+<input class="flex-grow bg-white border-0 border-b-2 border-outline-variant focus:ring-0 focus:border-secondary transition-all rounded-lg px-6 py-4" placeholder="Your email address" type="email"/>
+<button class="bg-primary text-on-primary px-8 py-4 rounded-lg font-bold steam-transition hover:bg-primary-container">
+                        Subscribe
+                    </button>
+</form>
+<p class="mt-8 text-sm text-on-surface-variant/60">Respecting your inbox, always.</p>
+</div>
+</section>
+</main>
+<footer class="mt-20 border-t border-outline-variant/30 bg-primary text-white">
+<div class="mx-auto grid max-w-7xl gap-12 px-4 py-14 sm:px-6 lg:grid-cols-4 lg:px-8">
+<div>
+<div class="font-headline text-2xl italic">The Artisanal Cafe</div>
+<p class="mt-4 max-w-sm text-sm leading-7 text-white/75">
+        A warm, editorial-inspired café experience built around slow mornings, thoughtful meals, and memorable gatherings.
+      </p>
+<div class="mt-6 flex items-center gap-3 text-white/70">
+<span class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/15">ig</span>
+<span class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/15">fb</span>
+<span class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/15">x</span>
+</div>
+</div>
+<div>
+<h3 class="font-semibold uppercase tracking-[0.18em] text-xs text-white/70">Explore</h3>
+<ul class="mt-5 space-y-3 text-sm text-white/80">
+<li><a class="hover:text-white" href="index.html">Home</a></li>
+<li><a class="hover:text-white" href="menu.html">Menu</a></li>
+<li><a class="hover:text-white" href="about.html">About Us</a></li>
+<li><a class="hover:text-white" href="gallery.html">Gallery</a></li>
+</ul>
+</div>
+<div>
+<h3 class="font-semibold uppercase tracking-[0.18em] text-xs text-white/70">Visit</h3>
+<ul class="mt-5 space-y-3 text-sm text-white/80">
+<li><a class="hover:text-white" href="reservations.html">Reservations</a></li>
+<li><a class="hover:text-white" href="events.html">Events &amp; Offers</a></li>
+<li><a class="hover:text-white" href="contact.html">Hours &amp; Location</a></li>
+<li><a class="hover:text-white" href="product.html">Featured Drink</a></li>
+</ul>
+</div>
+<div>
+<h3 class="font-semibold uppercase tracking-[0.18em] text-xs text-white/70">Contact</h3>
+<div class="mt-5 space-y-3 text-sm text-white/80">
+<p>245 Market Lane, Arts District</p>
+<p>(555) 014-CAFE</p>
+<p>hello@artisanalcafe.demo</p>
+<p>Mon–Sun: 7:00 AM – 9:00 PM</p>
+</div>
+</div>
+</div>
+<div class="border-t border-white/10">
+<div class="mx-auto flex max-w-7xl flex-col gap-3 px-4 py-5 text-xs uppercase tracking-[0.18em] text-white/55 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
+<p>© 2026 The Artisanal Cafe Demo Project</p>
+<p>Unified responsive front-end build</p>
+</div>
+</div>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

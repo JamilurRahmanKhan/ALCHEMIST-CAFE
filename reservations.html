@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+
+<html class="light scroll-smooth" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ALCHEMIST CAFE | Reservations &amp; Online Ordering</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;0,900;1,400;1,700&amp;family=Manrope:wght@200;300;400;500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+tailwind.config = {
+  darkMode: "class",
+  theme: {
+    extend: {
+      colors: {
+        primary: "#361f1a",
+        "primary-container": "#4e342e",
+        secondary: "#934930",
+        "secondary-container": "#fd9e7e",
+        tertiary: "#222617",
+        "tertiary-container": "#373c2b",
+        background: "#fcf9f4",
+        surface: "#fcf9f4",
+        "surface-bright": "#fcf9f4",
+        "surface-dim": "#dcdad5",
+        "surface-container-lowest": "#ffffff",
+        "surface-container-low": "#f6f3ee",
+        "surface-container": "#f0ede8",
+        "surface-container-high": "#ebe8e3",
+        "surface-container-highest": "#e5e2dd",
+        "surface-variant": "#e5e2dd",
+        outline: "#827471",
+        "outline-variant": "#d4c3bf",
+        "on-primary": "#ffffff",
+        "on-primary-container": "#c19c94",
+        "on-secondary": "#ffffff",
+        "on-secondary-container": "#76331b",
+        "on-surface": "#1c1c19",
+        "on-surface-variant": "#504442",
+        "on-background": "#1c1c19",
+        "on-tertiary": "#ffffff",
+        "on-tertiary-container": "#a2a790",
+        "on-error": "#ffffff",
+        error: "#ba1a1a",
+        "error-container": "#ffdad6",
+      },
+      fontFamily: {
+        headline: ["Noto Serif", "serif"],
+        body: ["Manrope", "sans-serif"],
+        label: ["Manrope", "sans-serif"],
+        notoserif: ["Noto Serif", "serif"],
+        "noto-serif": ["Noto Serif", "serif"],
+        manrope: ["Manrope", "sans-serif"],
+        "plus-jakarta": ["Plus Jakarta Sans", "sans-serif"],
+        serif: ["Noto Serif", "serif"],
+        sans: ["Manrope", "sans-serif"],
+      },
+      boxShadow: {
+        soft: "0 20px 50px rgba(54,31,26,0.08)",
+      }
+    }
+  }
+}
+</script>
+<link href="assets/styles.css" rel="stylesheet"/>
+</head>
+<body class="page-shell has-announcement bg-background text-on-surface">
+
+<header class="site-header fixed top-0 left-0 right-0 z-50">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="nav-shell mt-3 border border-white/50 bg-[rgba(252,249,244,0.92)] shadow-soft backdrop-blur-xl">
+<div class="nav-row flex items-center justify-between gap-3 px-4 py-3 sm:px-6">
+<a class="brand font-headline text-xl sm:text-2xl italic font-bold text-primary" href="index.html">The Artisanal Cafe</a>
+<nav class="desktop-nav hidden xl:flex items-center justify-center gap-5 2xl:gap-7 text-[15px] text-on-surface-variant">
+<a class="text-on-surface-variant hover:text-primary" href="index.html">Home</a>
+<a class="text-on-surface-variant hover:text-primary" href="menu.html">Menu</a>
+<a class="text-on-surface-variant hover:text-primary" href="about.html">About</a>
+<a class="text-on-surface-variant hover:text-primary" href="gallery.html">Gallery</a>
+<a class="text-on-surface-variant hover:text-primary" href="events.html">Events</a>
+<a class="text-primary font-semibold" href="reservations.html">Reservations</a>
+<a class="text-on-surface-variant hover:text-primary" href="contact.html">Contact</a>
+</nav>
+<div class="desktop-actions hidden md:flex items-center gap-2 xl:gap-3">
+<a class="rounded-full border border-outline/25 px-4 py-2 text-sm font-semibold text-primary transition hover:bg-surface-container" href="reservations.html#online-order">Order Online</a>
+<a class="rounded-full bg-secondary px-4 py-2 text-sm font-semibold text-on-secondary transition hover:opacity-90" href="reservations.html">Reserve</a>
+</div>
+<button aria-expanded="false" aria-label="Toggle menu" class="xl:hidden inline-flex h-11 w-11 items-center justify-center rounded-full border border-outline/20 bg-white/80 text-primary" id="mobileMenuButton">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+<nav class="mobile-menu hidden border-t border-outline-variant/40 px-4 py-4 xl:hidden" id="mobileMenu">
+<div class="grid gap-2">
+<a class="rounded-xl px-4 py-3 text-sm text-on-surface-variant" href="index.html">Home</a>
+<a class="rounded-xl px-4 py-3 text-sm text-on-surface-variant" href="menu.html">Menu</a>
+<a class="rounded-xl px-4 py-3 text-sm text-on-surface-variant" href="about.html">About</a>
+<a class="rounded-xl px-4 py-3 text-sm text-on-surface-variant" href="gallery.html">Gallery</a>
+<a class="rounded-xl px-4 py-3 text-sm text-on-surface-variant" href="events.html">Events</a>
+<a class="rounded-xl px-4 py-3 text-sm bg-surface-container font-semibold text-primary" href="reservations.html">Reservations</a>
+<a class="rounded-xl px-4 py-3 text-sm text-on-surface-variant" href="contact.html">Contact</a>
+<a class="mt-2 rounded-xl border border-outline/20 px-4 py-3 text-sm font-semibold text-primary" href="reservations.html#online-order">Order Online</a>
+<a class="rounded-xl bg-secondary px-4 py-3 text-sm font-semibold text-on-secondary" href="reservations.html">Reserve a Table</a>
+</div>
+</nav>
+</div>
+</div>
+</header>
+<main class="site-content"><div class="page-container-wide reservations-page"><section class="mb-20" id="online-order">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-8">
+<div class="max-w-2xl">
+<nav class="flex mb-6 text-sm font-medium uppercase tracking-widest text-on-surface-variant/60">
+<a class="hover:text-secondary steam-transition" href="index.html">Home</a>
+<span class="mx-3">/</span>
+<span class="text-secondary">Reservations</span>
+</nav>
+<h1 class="font-headline text-5xl md:text-7xl font-bold text-primary mb-6 leading-[1.1]">
+                        Experience the <span class="italic font-normal">Alchemy</span>
+</h1>
+<p class="text-on-surface-variant text-lg max-w-lg leading-relaxed">
+                        Join us in our sun-drenched sanctuary for a masterfully brewed experience. Whether you're staying for the atmosphere or savoring at home, we craft every moment with intention.
+                    </p>
+</div>
+<div class="bg-surface-container-low p-1.5 rounded-full flex items-center shadow-inner">
+<button class="px-8 py-3 rounded-full bg-primary text-on-primary font-bold steam-transition shadow-lg">Dine-In</button>
+<button class="px-8 py-3 rounded-full text-on-surface-variant font-semibold hover:text-secondary steam-transition">Takeaway &amp; Delivery</button>
+</div>
+</div>
+</section><div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+
+<div class="lg:col-span-7 space-y-12">
+<div class="bg-surface-container-lowest p-10 rounded-xl shadow-[0_8px_40px_rgba(54,31,26,0.06)]">
+<h2 class="font-headline text-3xl font-bold text-primary mb-8 border-b border-outline-variant/20 pb-6">Reservation Details</h2>
+<form class="space-y-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="space-y-2">
+<label class="text-sm font-bold text-primary/70 uppercase tracking-widest ml-1">Full Name</label>
+<input class="w-full bg-surface-low border-b-2 border-outline-variant/30 focus:border-secondary focus:ring-0 transition-all px-4 py-3 bg-transparent" placeholder="Julian Vane" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-bold text-primary/70 uppercase tracking-widest ml-1">Phone Number</label>
+<input class="w-full bg-surface-low border-b-2 border-outline-variant/30 focus:border-secondary focus:ring-0 transition-all px-4 py-3 bg-transparent" placeholder="+1 (555) 000-0000" type="tel"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-bold text-primary/70 uppercase tracking-widest ml-1">Email Address</label>
+<input class="w-full bg-surface-low border-b-2 border-outline-variant/30 focus:border-secondary focus:ring-0 transition-all px-4 py-3 bg-transparent" placeholder="julian@alchemy.com" type="email"/>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="space-y-2">
+<label class="text-sm font-bold text-primary/70 uppercase tracking-widest ml-1">Date</label>
+<div class="relative">
+<input class="w-full bg-surface-low border-b-2 border-outline-variant/30 focus:border-secondary focus:ring-0 transition-all px-4 py-3 bg-transparent" type="date"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-bold text-primary/70 uppercase tracking-widest ml-1">Guest Count</label>
+<select class="w-full bg-surface-low border-b-2 border-outline-variant/30 focus:border-secondary focus:ring-0 transition-all px-4 py-3 bg-transparent">
+<option>2 Guests</option>
+<option>3 Guests</option>
+<option>4 Guests</option>
+<option>5+ (Contact us)</option>
+</select>
+</div>
+</div>
+<div class="space-y-4">
+<label class="text-sm font-bold text-primary/70 uppercase tracking-widest ml-1">Available Times</label>
+<div class="grid grid-cols-3 md:grid-cols-5 gap-3">
+<button class="py-3 rounded-lg border border-tertiary-fixed-dim/40 text-tertiary font-bold hover:bg-tertiary-container hover:text-on-tertiary steam-transition" type="button">08:30</button>
+<button class="py-3 rounded-lg border border-tertiary-fixed-dim/40 text-tertiary font-bold hover:bg-tertiary-container hover:text-on-tertiary steam-transition" type="button">09:15</button>
+<button class="py-3 rounded-lg bg-tertiary-container text-on-tertiary font-bold" type="button">10:00</button>
+<button class="py-3 rounded-lg border border-tertiary-fixed-dim/40 text-tertiary font-bold hover:bg-tertiary-container hover:text-on-tertiary steam-transition" type="button">11:30</button>
+<button class="py-3 rounded-lg border border-tertiary-fixed-dim/40 text-tertiary font-bold hover:bg-tertiary-container hover:text-on-tertiary steam-transition" type="button">12:45</button>
+</div>
+</div>
+<div class="space-y-4">
+<label class="text-sm font-bold text-primary/70 uppercase tracking-widest ml-1">Seating Preference</label>
+<div class="flex flex-wrap gap-4">
+<label class="cursor-pointer group">
+<input checked="" class="hidden peer" name="seating" type="radio"/>
+<div class="px-6 py-3 rounded-lg border-2 border-outline-variant/20 peer-checked:border-secondary peer-checked:bg-secondary/5 group-hover:bg-surface-container steam-transition font-semibold">
+                                        Patio Garden
+                                    </div>
+</label>
+<label class="cursor-pointer group">
+<input class="hidden peer" name="seating" type="radio"/>
+<div class="px-6 py-3 rounded-lg border-2 border-outline-variant/20 peer-checked:border-secondary peer-checked:bg-secondary/5 group-hover:bg-surface-container steam-transition font-semibold text-on-surface-variant">
+                                        The Lounge
+                                    </div>
+</label>
+<label class="cursor-pointer group">
+<input class="hidden peer" name="seating" type="radio"/>
+<div class="px-6 py-3 rounded-lg border-2 border-outline-variant/20 peer-checked:border-secondary peer-checked:bg-secondary/5 group-hover:bg-surface-container steam-transition font-semibold text-on-surface-variant">
+                                        Main Dining
+                                    </div>
+</label>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-bold text-primary/70 uppercase tracking-widest ml-1">Special Requests</label>
+<textarea class="w-full bg-surface-low border-b-2 border-outline-variant/30 focus:border-secondary focus:ring-0 transition-all px-4 py-3 bg-transparent resize-none" placeholder="Anniversary, dietary restrictions, or specific table needs..." rows="3"></textarea>
+</div>
+<button class="w-full bg-primary text-on-primary py-5 rounded-lg font-bold text-xl hover:bg-primary-container steam-transition shadow-lg transform active:scale-[0.98]" type="submit">
+                            Confirm My Table
+                        </button>
+</form>
+</div>
+</div>
+
+<div class="lg:col-span-5 space-y-8 lg:sticky lg:top-32">
+<div class="bg-surface-container p-2 rounded-xl">
+<div class="bg-surface-container-lowest rounded-lg p-8 space-y-8">
+<div class="h-56 rounded-lg overflow-hidden relative">
+<img alt="Cafe Interior" class="w-full h-full object-cover" data-alt="cinematic shot of a high-end modern cafe interior with warm oak furniture, hanging plants, and soft morning light filtering through large windows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkmrhpCcNFZuMLhYwbGdYEwalUbvE0oxsMAlwPDT3S1hCrCmbfoMYE6IOi0PflcZuoZsCa7MxNgWQUGiEVdwd05ZqX78y_BtIpPf2q3AkNA6z81QxUy_AbPCXzA1YZiT9sZ5BkAHxw94hv1iKwIOu26FcHPwPnP_vRJzttVi2bnck8ZPs4ffvwadNp9h8PVRae_af8flCyT7lJgTnB8aKFlV5aR_-o5Qk5Y4nCjkBeLD4u9pwPtB4__pr6AtDENn8dMp-UyMOKJGQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent flex items-end p-6">
+<span class="text-white font-headline text-2xl font-bold italic">The Alchemist Table</span>
+</div>
+</div>
+<div class="space-y-6">
+<h3 class="font-headline text-2xl font-bold text-primary">Your Experience</h3>
+<div class="space-y-4">
+<div class="flex items-center justify-between text-on-surface-variant">
+<span class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary">calendar_today</span> Date</span>
+<span class="font-bold text-primary">Dec 24, 2024</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant">
+<span class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary">schedule</span> Time</span>
+<span class="font-bold text-primary">10:00 AM</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant">
+<span class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary">group</span> Guests</span>
+<span class="font-bold text-primary">2 People</span>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant">
+<span class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary">chair</span> Seating</span>
+<span class="font-bold text-primary">Patio Garden</span>
+</div>
+</div>
+<div class="pt-6 border-t border-outline-variant/20 flex items-start gap-4 text-sm text-on-surface-variant/80 italic leading-relaxed">
+<span class="material-symbols-outlined text-tertiary">info</span>
+<p>Please arrive 10 minutes prior to your reservation. Tables are held for a maximum of 15 minutes past the booking time.</p>
+</div>
+</div>
+</div>
+</div>
+
+<div class="grid grid-cols-1 gap-6">
+<div class="bg-surface-container-low p-6 rounded-xl border border-outline-variant/10">
+<div class="flex items-center gap-4 mb-3">
+<div class="w-10 h-10 rounded-full bg-tertiary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-tertiary">verified</span>
+</div>
+<h4 class="font-bold text-primary">Our Promise</h4>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed">Artisan roasted beans, organic dairy, and locally sourced ingredients. Every plate is crafted with the precision of an alchemist.</p>
+</div>
+<div class="bg-surface-container-low p-6 rounded-xl border border-outline-variant/10">
+<div class="flex items-center gap-4 mb-3">
+<div class="w-10 h-10 rounded-full bg-secondary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary">map</span>
+</div>
+<h4 class="font-bold text-primary">Delivery Radius</h4>
+</div>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-3">Serving within 5 miles of the hearth. Free delivery for orders over $45.</p>
+<div class="h-32 rounded-lg bg-surface-container-highest overflow-hidden">
+<img alt="Delivery Area Map" class="w-full h-full object-cover opacity-60" data-alt="abstract minimalist city map design with earthy tones and warm highlights" data-location="New York" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8dmyKWfzoOJ8ZfTyn_ZBFPf6wPb8jTOy6ne0oJwfbfHLVvYQhec-RVdbcRZf7MPP9gYWmd2WZ5KaSVipGY8pK6HH1SVNqiKuHmTgR85XpRGKbJ7rXzkWBUzutsEtA5PbJJOEBnvDD80yvrY-2gAjzbcEmB7UHaD-p-gSUTRkWGkvC13aJ0iw3dq0kwUP-VilUBFN1AJC_8uodlPGP1NXE4mrZqfCwVsogGI48kR7ThRLlvrCdbIA6bd4ZbVfmSH14Dzk9ut9BpeU"/>
+</div>
+</div>
+</div>
+</div>
+</div><section class="mt-32 py-20 bg-primary rounded-3xl overflow-hidden relative">
+<div class="absolute inset-0 opacity-10">
+<img alt="Coffee Texture" class="w-full h-full object-cover" data-alt="macro photograph of coffee beans on burlap sack with dramatic warm lighting and textures" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoQE9YY8gFV2fORnCI-Omz_X-Q8pWp9wtpAXbGKe5alne3-BSwh6GdoqEQiwFOxQBhSCK56twZd-eRK3YZYGwIHVXwaLBhGhiV5QUNUrZ4jsRc8V49LmKRZxmfHI3uCq4DNAFa50XJn6QRFvURQQr8zcsc2mKO2FXfV9h5vRzqdU3uP5CC3XgGEyOPknuAwabAFYHm5tX_ImHXKLCnFPNdOcY8c7pzFlSFiob6Rsa6UyrJ4-NjtuwKNYaC8nVLrAwHSvGjWN5VVYo"/>
+</div>
+<div class="relative z-10 max-w-3xl mx-auto text-center px-8">
+<span class="material-symbols-outlined text-secondary text-5xl mb-6" data-weight="fill">favorite</span>
+<h2 class="font-headline text-4xl font-bold text-background mb-6">We look forward to hosting you.</h2>
+<p class="text-primary-fixed-dim text-lg mb-10 leading-relaxed">
+                    Fast confirmation and exceptionally friendly service guaranteed. For groups larger than 6, please call us directly to arrange a curated experience.
+                </p>
+<div class="flex flex-col md:flex-row gap-4 justify-center">
+<button class="bg-secondary text-on-secondary px-10 py-4 rounded-full font-bold hover:bg-on-secondary-container steam-transition shadow-xl" data-link="contact.html">Contact Concierge</button>
+<button class="border border-outline-variant/30 text-background px-10 py-4 rounded-full font-bold hover:bg-background/10 steam-transition" data-link="about.html">View Our History</button>
+</div>
+</div>
+</section>
+</div></main>
+<footer class="mt-20 border-t border-outline-variant/30 bg-primary text-white">
+<div class="mx-auto grid max-w-7xl gap-12 px-4 py-14 sm:px-6 lg:grid-cols-4 lg:px-8">
+<div>
+<div class="font-headline text-2xl italic">The Artisanal Cafe</div>
+<p class="mt-4 max-w-sm text-sm leading-7 text-white/75">
+        A warm, editorial-inspired café experience built around slow mornings, thoughtful meals, and memorable gatherings.
+      </p>
+<div class="mt-6 flex items-center gap-3 text-white/70">
+<span class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/15">ig</span>
+<span class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/15">fb</span>
+<span class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/15">x</span>
+</div>
+</div>
+<div>
+<h3 class="font-semibold uppercase tracking-[0.18em] text-xs text-white/70">Explore</h3>
+<ul class="mt-5 space-y-3 text-sm text-white/80">
+<li><a class="hover:text-white" href="index.html">Home</a></li>
+<li><a class="hover:text-white" href="menu.html">Menu</a></li>
+<li><a class="hover:text-white" href="about.html">About Us</a></li>
+<li><a class="hover:text-white" href="gallery.html">Gallery</a></li>
+</ul>
+</div>
+<div>
+<h3 class="font-semibold uppercase tracking-[0.18em] text-xs text-white/70">Visit</h3>
+<ul class="mt-5 space-y-3 text-sm text-white/80">
+<li><a class="hover:text-white" href="reservations.html">Reservations</a></li>
+<li><a class="hover:text-white" href="events.html">Events &amp; Offers</a></li>
+<li><a class="hover:text-white" href="contact.html">Hours &amp; Location</a></li>
+<li><a class="hover:text-white" href="product.html">Featured Drink</a></li>
+</ul>
+</div>
+<div>
+<h3 class="font-semibold uppercase tracking-[0.18em] text-xs text-white/70">Contact</h3>
+<div class="mt-5 space-y-3 text-sm text-white/80">
+<p>245 Market Lane, Arts District</p>
+<p>(555) 014-CAFE</p>
+<p>hello@artisanalcafe.demo</p>
+<p>Mon–Sun: 7:00 AM – 9:00 PM</p>
+</div>
+</div>
+</div>
+<div class="border-t border-white/10">
+<div class="mx-auto flex max-w-7xl flex-col gap-3 px-4 py-5 text-xs uppercase tracking-[0.18em] text-white/55 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
+<p>© 2026 The Artisanal Cafe Demo Project</p>
+<p>Unified responsive front-end build</p>
+</div>
+</div>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

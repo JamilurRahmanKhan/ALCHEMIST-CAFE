@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+
+<html class="light scroll-smooth" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Product</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;0,900;1,400;1,700&amp;family=Manrope:wght@200;300;400;500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+tailwind.config = {
+  darkMode: "class",
+  theme: {
+    extend: {
+      colors: {
+        primary: "#361f1a",
+        "primary-container": "#4e342e",
+        secondary: "#934930",
+        "secondary-container": "#fd9e7e",
+        tertiary: "#222617",
+        "tertiary-container": "#373c2b",
+        background: "#fcf9f4",
+        surface: "#fcf9f4",
+        "surface-bright": "#fcf9f4",
+        "surface-dim": "#dcdad5",
+        "surface-container-lowest": "#ffffff",
+        "surface-container-low": "#f6f3ee",
+        "surface-container": "#f0ede8",
+        "surface-container-high": "#ebe8e3",
+        "surface-container-highest": "#e5e2dd",
+        "surface-variant": "#e5e2dd",
+        outline: "#827471",
+        "outline-variant": "#d4c3bf",
+        "on-primary": "#ffffff",
+        "on-primary-container": "#c19c94",
+        "on-secondary": "#ffffff",
+        "on-secondary-container": "#76331b",
+        "on-surface": "#1c1c19",
+        "on-surface-variant": "#504442",
+        "on-background": "#1c1c19",
+        "on-tertiary": "#ffffff",
+        "on-tertiary-container": "#a2a790",
+        "on-error": "#ffffff",
+        error: "#ba1a1a",
+        "error-container": "#ffdad6",
+      },
+      fontFamily: {
+        headline: ["Noto Serif", "serif"],
+        body: ["Manrope", "sans-serif"],
+        label: ["Manrope", "sans-serif"],
+        notoserif: ["Noto Serif", "serif"],
+        "noto-serif": ["Noto Serif", "serif"],
+        manrope: ["Manrope", "sans-serif"],
+        "plus-jakarta": ["Plus Jakarta Sans", "sans-serif"],
+        serif: ["Noto Serif", "serif"],
+        sans: ["Manrope", "sans-serif"],
+      },
+      boxShadow: {
+        soft: "0 20px 50px rgba(54,31,26,0.08)",
+      }
+    }
+  }
+}
+</script>
+<link href="assets/styles.css" rel="stylesheet"/>
+</head>
+<body class="page-shell has-announcement bg-background text-on-surface">
+
+<header class="site-header fixed top-0 left-0 right-0 z-50">
+<div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+<div class="nav-shell mt-3 border border-white/50 bg-[rgba(252,249,244,0.92)] shadow-soft backdrop-blur-xl">
+<div class="nav-row flex items-center justify-between gap-3 px-4 py-3 sm:px-6">
+<a class="brand font-headline text-xl sm:text-2xl italic font-bold text-primary" href="index.html">The Artisanal Cafe</a>
+<nav class="desktop-nav hidden xl:flex items-center justify-center gap-5 2xl:gap-7 text-[15px] text-on-surface-variant">
+<a class="text-on-surface-variant hover:text-primary" href="index.html">Home</a>
+<a class="text-on-surface-variant hover:text-primary" href="menu.html">Menu</a>
+<a class="text-on-surface-variant hover:text-primary" href="about.html">About</a>
+<a class="text-on-surface-variant hover:text-primary" href="gallery.html">Gallery</a>
+<a class="text-on-surface-variant hover:text-primary" href="events.html">Events</a>
+<a class="text-on-surface-variant hover:text-primary" href="reservations.html">Reservations</a>
+<a class="text-on-surface-variant hover:text-primary" href="contact.html">Contact</a>
+</nav>
+<div class="desktop-actions hidden md:flex items-center gap-2 xl:gap-3">
+<a class="rounded-full border border-outline/25 px-4 py-2 text-sm font-semibold text-primary transition hover:bg-surface-container" href="reservations.html#online-order">Order Online</a>
+<a class="rounded-full bg-secondary px-4 py-2 text-sm font-semibold text-on-secondary transition hover:opacity-90" href="reservations.html">Reserve</a>
+</div>
+<button aria-expanded="false" aria-label="Toggle menu" class="xl:hidden inline-flex h-11 w-11 items-center justify-center rounded-full border border-outline/20 bg-white/80 text-primary" id="mobileMenuButton">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+<nav class="mobile-menu hidden border-t border-outline-variant/40 px-4 py-4 xl:hidden" id="mobileMenu">
+<div class="grid gap-2">
+<a class="rounded-xl px-4 py-3 text-sm text-on-surface-variant" href="index.html">Home</a>
+<a class="rounded-xl px-4 py-3 text-sm text-on-surface-variant" href="menu.html">Menu</a>
+<a class="rounded-xl px-4 py-3 text-sm text-on-surface-variant" href="about.html">About</a>
+<a class="rounded-xl px-4 py-3 text-sm text-on-surface-variant" href="gallery.html">Gallery</a>
+<a class="rounded-xl px-4 py-3 text-sm text-on-surface-variant" href="events.html">Events</a>
+<a class="rounded-xl px-4 py-3 text-sm text-on-surface-variant" href="reservations.html">Reservations</a>
+<a class="rounded-xl px-4 py-3 text-sm text-on-surface-variant" href="contact.html">Contact</a>
+<a class="mt-2 rounded-xl border border-outline/20 px-4 py-3 text-sm font-semibold text-primary" href="reservations.html#online-order">Order Online</a>
+<a class="rounded-xl bg-secondary px-4 py-3 text-sm font-semibold text-on-secondary" href="reservations.html">Reserve a Table</a>
+</div>
+</nav>
+</div>
+</div>
+</header>
+<main class="site-content"><div class="page-container-wide product-page py-4 md:py-8"><nav class="flex items-center gap-2 mb-8 text-sm font-medium tracking-wide text-on-surface-variant/70 uppercase">
+<a class="hover:text-secondary steam-transition" href="index.html">Home</a>
+<span class="material-symbols-outlined text-[12px]" data-icon="chevron_right">chevron_right</span>
+<a class="hover:text-secondary steam-transition" href="menu.html">Menu</a>
+<span class="material-symbols-outlined text-[12px]" data-icon="chevron_right">chevron_right</span>
+<span class="text-primary font-bold">Signature Honey-Oat Latte</span>
+</nav>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+
+<div class="lg:col-span-7 space-y-6">
+<div class="relative group overflow-hidden rounded-xl bg-surface-container-low p-2">
+<img alt="Signature Honey-Oat Latte" class="w-full aspect-[4/5] object-cover rounded-lg transform steam-transition group-hover:scale-105" data-alt="close-up of a premium honey oat milk latte in a ceramic mug with intricate latte art and a drizzle of golden honey on top in a sunlit cafe" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDf629ZuiCiKAlBPT2CYbreei8S4aNufwnHPyp0kytVIaUb4zjh8q2rqSS2D3S0EWMA7-gyWKU46ESnmJSLguDGgJ9gu103vh-kzlJ9YhSWPFQLUr8bcFh_TxIMePBtTnhAyVBuvY8BJEvMaTTS-Y0vqqWXNovtpQzZ60TiuqryFQPAFWGBbASPTPmIT8RuXLM2o5CPOTwb-KsyyzuVpeOigy--MyyqFUEaGv7ST8URj7yB3FMxvSWZFpQz8KcvYvLaFgF1ooOLw2w"/>
+</div>
+<div class="grid grid-cols-3 gap-4">
+<div class="aspect-square rounded-lg overflow-hidden bg-surface-container-low p-1 cursor-pointer">
+<img alt="Detail 1" class="w-full h-full object-cover rounded-md" data-alt="close up of roasted coffee beans and a honey dipper on a rustic wooden table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpir2h6QwXR0zS4iXuPHT0RYZ1krvSgjZuvdCfYjdgUsggfO0bp0LOkJsbwWCNX32er2LmWWKnhYXLlqCIeMW629M7CF7T-jhZa9QOidACkD4-2UeKEt69vQNCviCDs7tFopZFgfz_KP2YdbItjOJpZ71DjTefokt5rFxV0HK2VOM9x-Mdf7m9dB3D_ZWH1lsNL7MQCU0IdoPnKU6CA-frmAHM53cke1SVkMNCjjmFjSO9p6Whqh2KdhpVA-v0S6u6acn7rKqQIzg"/>
+</div>
+<div class="aspect-square rounded-lg overflow-hidden bg-surface-container-low p-1 cursor-pointer">
+<img alt="Detail 2" class="w-full h-full object-cover rounded-md" data-alt="steam rising from a warm coffee cup with soft focus background of a cozy cafe interior" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDev6ipX5MuA-1YnNrR1hblXrGke73nnZnnLKEptj7oRWifUZX6KxUL4RjEsLuuybfayQqSY8Si4EARS9YB4LenRmy0mks0NH-IsJ2phPH1yf64qkcNiaPAvhpD3RQpAjkZ4XCNoseH8On5riGDueLzODHhhJ_p3UFcraS-iL_QsvfIW0iItCUmPFMV9tGMkhmQVNccHl3qE6-USG8s2-5MVFPQtI8zj-F9YMBZEY-G8OxSati1LL-E2gUyMbGKtOfFO-ubudDckcY"/>
+</div>
+<div class="aspect-square rounded-lg overflow-hidden bg-surface-container-low p-1 cursor-pointer">
+<img alt="Detail 3" class="w-full h-full object-cover rounded-md" data-alt="artisan barista pouring oat milk into a dark espresso base creating a flower pattern" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBFSFhPNEkvBD99nusZozq5dsZK0HSskBauX3uTwdcuZAinYdcw326tf2ODFoODQobXJU0NbszV7AzZlc0f2kJfsueET7SRQgwPlKv1IqWdennhoPbOegtik6f1GkEtWXheH6jWaiEnAwXNM5ZV7GL7W1mdMnzTZoe6mdznAhxKcBtrAGvA0a8_VyVxqkWF9HCteaH_QmDEepIDjg3kszAqwJ8P4DIBN6oNuVrD6Dp7v8v84P6M4HZcy2prLWULmBNTvvq5HGwRM_Y"/>
+</div>
+</div>
+</div>
+
+<div class="lg:col-span-5 space-y-10 sticky top-32">
+<section>
+<div class="flex justify-between items-start mb-4">
+<h1 class="text-4xl md:text-5xl font-serif italic text-primary leading-tight">Signature Honey-Oat Latte</h1>
+<span class="text-2xl font-body font-light text-secondary">$6.50</span>
+</div>
+<div class="flex items-center gap-2 mb-6 text-secondary">
+<div class="flex">
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" data-icon="star_half">star_half</span>
+</div>
+<span class="text-xs font-bold tracking-widest uppercase text-on-surface-variant/60">(48 Reviews)</span>
+</div>
+<p class="text-lg text-on-surface-variant leading-relaxed mb-8">
+                        Our house-roasted single-origin espresso blended with creamy artisanal oat milk, infused with raw local wildflower honey and a whisper of Madagascar vanilla. A golden ritual for the soul.
+                    </p>
+
+<div class="flex gap-4">
+<button class="flex-1 bg-primary text-on-primary py-4 rounded-xl font-bold tracking-widest uppercase text-xs steam-transition hover:bg-primary-container active:scale-95 shadow-lg shadow-primary/10" data-link="reservations.html#online-order">
+                            Add to Order
+                        </button>
+<button class="w-14 h-14 border-none bg-surface-container-high rounded-xl flex items-center justify-center steam-transition hover:bg-surface-container-highest active:scale-95">
+<span class="material-symbols-outlined text-primary" data-icon="favorite">favorite</span>
+</button>
+</div>
+</section>
+
+<section class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container-low p-4 rounded-xl flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-tertiary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-tertiary" data-icon="eco">eco</span>
+</div>
+<div>
+<span class="block text-[10px] uppercase tracking-tighter text-on-surface-variant/60 font-bold">Base</span>
+<span class="text-sm font-semibold text-primary">Artisan Oat</span>
+</div>
+</div>
+<div class="bg-surface-container-low p-4 rounded-xl flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-secondary/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary" data-icon="hive">hive</span>
+</div>
+<div>
+<span class="block text-[10px] uppercase tracking-tighter text-on-surface-variant/60 font-bold">Sweetener</span>
+<span class="text-sm font-semibold text-primary">Wildflower Honey</span>
+</div>
+</div>
+</section>
+
+<section class="space-y-6">
+<div>
+<h3 class="text-xs font-bold uppercase tracking-widest text-on-surface mb-4">Select Milk Type</h3>
+<div class="flex flex-wrap gap-3">
+<button class="px-5 py-2.5 rounded-full bg-primary text-on-primary text-sm font-medium steam-transition">Oat Milk</button>
+<button class="px-5 py-2.5 rounded-full bg-surface-container-high text-primary text-sm font-medium hover:bg-surface-container-highest steam-transition">Almond</button>
+<button class="px-5 py-2.5 rounded-full bg-surface-container-high text-primary text-sm font-medium hover:bg-surface-container-highest steam-transition">Whole Milk</button>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-8">
+<div>
+<h3 class="text-xs font-bold uppercase tracking-widest text-on-surface mb-4">Size</h3>
+<select class="w-full bg-surface-container-low border-none rounded-lg text-sm p-3 focus:ring-secondary">
+<option>Regular (12oz)</option>
+<option>Grande (16oz)</option>
+</select>
+</div>
+<div>
+<h3 class="text-xs font-bold uppercase tracking-widest text-on-surface mb-4">Sweetness</h3>
+<select class="w-full bg-surface-container-low border-none rounded-lg text-sm p-3 focus:ring-secondary">
+<option>Standard</option>
+<option>Half Honey</option>
+<option>Extra Sweet</option>
+</select>
+</div>
+</div>
+</section>
+
+<div class="bg-surface-container-high p-6 rounded-xl relative overflow-hidden">
+<span class="material-symbols-outlined absolute -right-4 -bottom-4 text-primary/5 text-8xl" data-icon="format_quote">format_quote</span>
+<div class="flex items-center gap-4 mb-3">
+<img class="w-10 h-10 rounded-full object-cover" data-alt="portrait of a smiling artisan barista with a leather apron" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqr-6OMPBmGry9-SXjYl0U-Xqc3xil7WJo_BnJYJkhJr-HrQxzVsb9tXLCCSuWqRmxcWIj-0bisBmYyG_dgeNBpvsoxrGki8pR_WtYWQ2o0vn90Q_dYVprUQM8djSTo_HxwV6QrDYvZ0IRLGtIMmmuLLjJ1ID2aw0scfTPJS_62_IPrqNDCfb4kKaXVMSsnDGt_twvVxRklsmUaBshjkamIWWQU3O4Z0s1Z8RqyX0mAnFoR0DKHuUxY-nfT47fk1A5BsN_UUaOqRw"/>
+<div>
+<h4 class="text-sm font-bold text-primary italic font-serif">A Note from Elias</h4>
+<p class="text-[10px] uppercase tracking-widest text-on-surface-variant">Lead Barista</p>
+</div>
+</div>
+<p class="text-sm italic text-on-surface-variant leading-relaxed">
+                        "The trick is the temperature of the honey. We warm it slightly before the espresso hits, ensuring it dissolves into a silk-like texture that clings to the oat milk's natural creaminess."
+                    </p>
+</div>
+</div>
+</div><div class="mt-24 grid grid-cols-1 md:grid-cols-2 gap-16">
+
+<section>
+<h2 class="text-3xl font-serif italic text-primary mb-8">Perfect Pairings</h2>
+<div class="space-y-4">
+<div class="flex items-center gap-4 p-4 rounded-xl bg-surface-container-lowest border border-outline-variant/10 hover:shadow-xl transition-shadow cursor-pointer">
+<img class="w-20 h-20 rounded-lg object-cover" data-alt="buttery flaky golden brown artisan croissant on a white plate" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAh8S5VVIn7U2a_Go1xrSXSQF4a5mbrFg38CNkl8JDdRAbVOpG03X0OKaC0Eibm43UBrHymIFklG51bzgCLpKShR1mWNa2Zzu0RkXbnHiJxNtTwF8FSXeWmg0keGTclu0n7ta1tdPfoJdjynfjighENu9BkOxaqMNN-HNvOeg_07dkRDZtdFjHJXmncLf25i3jkbUBNP6QCpqKpwMqu4UN8YcIHFLl9nwPiUZ_Kbfi2uRdymVnCgaabnL6jORtLA1lSY6UBpT1fR88"/>
+<div class="flex-1">
+<h4 class="font-serif italic text-lg text-primary">Classic Butter Croissant</h4>
+<p class="text-xs text-on-surface-variant">Flaky, 12-hour fermented pastry.</p>
+</div>
+<span class="text-secondary font-bold">$4.25</span>
+</div>
+<div class="flex items-center gap-4 p-4 rounded-xl bg-surface-container-lowest border border-outline-variant/10 hover:shadow-xl transition-shadow cursor-pointer">
+<img class="w-20 h-20 rounded-lg object-cover" data-alt="slice of lemon drizzle cake with sugar glaze and a sprig of mint" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFexkQ1Nl7FU2hRwdoJuQ56RsrXuvuurMWwhJ0G_xtnyeaCb6w9Phxxf6cI436NLYNk9Qk5GDsq7I-9SfppRxoMt5gUPSqElFzwpe2un2ZkSUqJhdqnJ9HSH5OM1LwfCetH7olq7gwCMDIDqMJiKzTG9An_juzwTTmTbjc2xqwhYdiJIdyh9U0Qr8xxIi6ykLAGyWMQKhPbvoEEwgkImeSha-X9p39TBtCNuVx8jpD0v8wGfJy3Y_lYxhD77ImvGlDcWH-11-mm2A"/>
+<div class="flex-1">
+<h4 class="font-serif italic text-lg text-primary">Lemon Drizzle Cake</h4>
+<p class="text-xs text-on-surface-variant">Zesty, moist sponge with organic icing.</p>
+</div>
+<span class="text-secondary font-bold">$5.50</span>
+</div>
+</div>
+</section>
+
+<section>
+<h2 class="text-3xl font-serif italic text-primary mb-8">Vital Statistics</h2>
+<div class="bg-surface-container p-8 rounded-xl space-y-6">
+<div class="flex justify-between border-b border-outline-variant/20 pb-4">
+<span class="text-sm font-bold uppercase tracking-widest text-on-surface-variant/80">Energy</span>
+<span class="font-serif italic text-primary">240 kcal</span>
+</div>
+<div class="flex justify-between border-b border-outline-variant/20 pb-4">
+<span class="text-sm font-bold uppercase tracking-widest text-on-surface-variant/80">Caffeine</span>
+<span class="font-serif italic text-primary">150 mg</span>
+</div>
+<div class="flex justify-between border-b border-outline-variant/20 pb-4">
+<span class="text-sm font-bold uppercase tracking-widest text-on-surface-variant/80">Sugars</span>
+<span class="font-serif italic text-primary">14g (Natural Honey)</span>
+</div>
+<div class="flex items-start gap-2 pt-2">
+<span class="material-symbols-outlined text-error text-sm mt-0.5" data-icon="warning">warning</span>
+<p class="text-xs text-on-surface-variant leading-relaxed">
+<span class="font-bold">Allergens:</span> Prepared in a facility that handles nuts, dairy, and gluten.
+                        </p>
+</div>
+</div>
+</section>
+</div><section class="mt-24">
+<div class="flex justify-between items-end mb-12">
+<div>
+<h2 class="text-4xl font-serif italic text-primary">You May Also Like</h2>
+<p class="text-on-surface-variant mt-2">Explore other treasures from our seasonal brew collection.</p>
+</div>
+<div class="flex gap-4">
+<button class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center hover:bg-surface-container-highest steam-transition">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<button class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center hover:bg-surface-container-highest steam-transition">
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] overflow-hidden rounded-xl bg-surface-container-low mb-6 relative">
+<img class="w-full h-full object-cover steam-transition group-hover:scale-110" data-alt="Vanilla bean latte in a glass cup with vanilla pods resting on the side" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhFk88tToyt8u1tXncaijZTQzJVGDXHVjUQz5RvYqwY6zSFsHEDlEqYiqCIkOx5_18mQHBwNF8a7QBRpoRoxstm4ZZJEw4nKzEkdOMN8OtIWxp_SL9VNNpdfYbqbsaty3IbW9AVO5ZmVwuiw2TMn36ticll0RQTVfy1Jy57ed-eikcA23snWcqRYPLLKCXPUDdr_nEJ_f9OPGEjv96lomS1M5maY3ldBMgeatHBIq6HmWfiQutmngXRfsXU6PZmDv4PzHqY0MThd0"/>
+<div class="absolute top-4 right-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-[10px] font-bold tracking-tighter uppercase text-primary">Seasonal</div>
+</div>
+<h3 class="font-serif italic text-2xl text-primary group-hover:text-secondary steam-transition">Vanilla Bean Latte</h3>
+<p class="text-secondary font-bold mt-1">$6.25</p>
+</div>
+
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] overflow-hidden rounded-xl bg-surface-container-low mb-6 relative">
+<img class="w-full h-full object-cover steam-transition group-hover:scale-110" data-alt="Iced caramel macchiato with distinct layers of espresso and milk and caramel drizzle" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLheS3-K-LCQTDaOeOSbtNCwq0upzZZp8hZbNS6cSX3bhSJbek0dL8R1sEQbcDl5ZHnS4RDYoBTHda_HVU3_pbC7TEZmpASu2YBsEYZD0dTxGlJcGXDKPB3Dk1u96NqT42tnMelksnhG_TjvHc1eXrL89od7cL0W6es3ueNwqhUDb-R3ahmqk8OHX1Tz1gj_TLUwIZ8l-tP-5wZvNPn4jxgLS6Zd8yl998w_EzZaPvkelRhc-vpOQizI4W-mV3dBgW8RjSgzeJYXk"/>
+</div>
+<h3 class="font-serif italic text-2xl text-primary group-hover:text-secondary steam-transition">Iced Caramel Macchiato</h3>
+<p class="text-secondary font-bold mt-1">$6.75</p>
+</div>
+
+<div class="group cursor-pointer">
+<div class="aspect-[4/5] overflow-hidden rounded-xl bg-surface-container-low mb-6 relative">
+<img class="w-full h-full object-cover steam-transition group-hover:scale-110" data-alt="warm lavender infusion latte in a light purple ceramic cup" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmbal2tBqjzpr-_NDcyqSGtZ2xU8vflaXjDcW7kEehfuMmaPfVF1KWG4hDhMCqX2tYdpOVBNnLfZmFLGtyE43T5DlpUwZKgtICucR2BrWQy_GHVsy-c3fhW0GBpKKNcAj0XJoMjkX8NJkheY3A_5cdwqH8YpxoEXGG8-pwJnCa6OisN3VBXBJFaUpWWTxowjuiJRb7PfwdRVO75C9zZujjfGKxaUl5SIooJBXPHCjf-N13xZBB-zv_bbFQAxV3wVDcLUXR-mn4Hvo"/>
+</div>
+<h3 class="font-serif italic text-2xl text-primary group-hover:text-secondary steam-transition">Lavender Mist Fog</h3>
+<p class="text-secondary font-bold mt-1">$5.95</p>
+</div>
+</div>
+</section>
+</div></main>
+<footer class="mt-20 border-t border-outline-variant/30 bg-primary text-white">
+<div class="mx-auto grid max-w-7xl gap-12 px-4 py-14 sm:px-6 lg:grid-cols-4 lg:px-8">
+<div>
+<div class="font-headline text-2xl italic">The Artisanal Cafe</div>
+<p class="mt-4 max-w-sm text-sm leading-7 text-white/75">
+        A warm, editorial-inspired café experience built around slow mornings, thoughtful meals, and memorable gatherings.
+      </p>
+<div class="mt-6 flex items-center gap-3 text-white/70">
+<span class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/15">ig</span>
+<span class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/15">fb</span>
+<span class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/15">x</span>
+</div>
+</div>
+<div>
+<h3 class="font-semibold uppercase tracking-[0.18em] text-xs text-white/70">Explore</h3>
+<ul class="mt-5 space-y-3 text-sm text-white/80">
+<li><a class="hover:text-white" href="index.html">Home</a></li>
+<li><a class="hover:text-white" href="menu.html">Menu</a></li>
+<li><a class="hover:text-white" href="about.html">About Us</a></li>
+<li><a class="hover:text-white" href="gallery.html">Gallery</a></li>
+</ul>
+</div>
+<div>
+<h3 class="font-semibold uppercase tracking-[0.18em] text-xs text-white/70">Visit</h3>
+<ul class="mt-5 space-y-3 text-sm text-white/80">
+<li><a class="hover:text-white" href="reservations.html">Reservations</a></li>
+<li><a class="hover:text-white" href="events.html">Events &amp; Offers</a></li>
+<li><a class="hover:text-white" href="contact.html">Hours &amp; Location</a></li>
+<li><a class="hover:text-white" href="product.html">Featured Drink</a></li>
+</ul>
+</div>
+<div>
+<h3 class="font-semibold uppercase tracking-[0.18em] text-xs text-white/70">Contact</h3>
+<div class="mt-5 space-y-3 text-sm text-white/80">
+<p>245 Market Lane, Arts District</p>
+<p>(555) 014-CAFE</p>
+<p>hello@artisanalcafe.demo</p>
+<p>Mon–Sun: 7:00 AM – 9:00 PM</p>
+</div>
+</div>
+</div>
+<div class="border-t border-white/10">
+<div class="mx-auto flex max-w-7xl flex-col gap-3 px-4 py-5 text-xs uppercase tracking-[0.18em] text-white/55 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
+<p>© 2026 The Artisanal Cafe Demo Project</p>
+<p>Unified responsive front-end build</p>
+</div>
+</div>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
